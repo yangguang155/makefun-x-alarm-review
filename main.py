@@ -4,7 +4,8 @@ A five-star edited review after 214 mornings: the ceiling projection
 turns insomnia into a live scoreboard at 3:47 while the partner sleeps,
 and the reviewer is losing. Specific feature, precise numbers, extra
 comic beat with no wasted words. Won blind round 10/10 and mutation
-round 8/8 against decoys.
+round 8/8 against decoys. Editor revision: clarified that the star
+rating is part of the review format, not decoration.
 """
 
 import os
